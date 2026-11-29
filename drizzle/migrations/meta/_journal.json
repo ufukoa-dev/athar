@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795960674363,
+      "tag": "0000_saas_accounts_and_private_workspaces",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795962831051,
+      "tag": "0001_change_master_email",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795963064843,
+      "tag": "0002_restore_master_email",
+      "breakpoints": true
+    }
+  ]
+}
